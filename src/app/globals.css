@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* globals.css */
+.mask-text {
+  -webkit-mask-image: text;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+  mask-image: text;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+
+  mask-composite: intersect;
+  -webkit-mask-composite: destination-in;
+
+  mix-blend-mode: normal;
+}
+
+
+
+@theme {
+  --breakpoint-@3xs	: 300px;
+  --breakpoint-2xs	: 375px;
+  --breakpoint-@xs	: 425px;
+
+}
+
+
+/* Example - Global highlight for the whole website */
+*::selection {
+  background: #ff0000bd;
+  color: #ffff;
+}
+
+
+#gradient-canvas {
+  width:100%;
+  height:100%;
+  --gradient-color-1: #c3e4ff; 
+  --gradient-color-2: #ff0000; 
+  --gradient-color-3: #eae2ff;  
+  --gradient-color-4: #ff0000;
+}
